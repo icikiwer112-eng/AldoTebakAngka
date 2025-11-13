@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minesweeper - Level System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="panel">
+      <div id="mine-count" class="display">000</div>
+      <button id="reset-btn" class="reset">🙂</button>
+      <div id="timer" class="display">000</div>
+    </header>
+
+    <div class="level-panel">
+      <label>Pilih Level:</label>
+      <select id="level-select">
+        <option value="easy">🟢 Mudah (9x9 - 10 bom)</option>
+        <option value="medium">🟠 Sedang (16x16 - 40 bom)</option>
+        <option value="hard">🔴 Sulit (24x24 - 99 bom)</option>
+      </select>
+      <button id="new-game">Game Baru</button>
+      <button id="restart">Restart</button>
+    </div>
+
+    <main>
+      <div id="board" class="board"></div>
+    </main>
+  </div>
+
+  <!-- overlay: ledakan -->
+  <div id="explosion-overlay" class="overlay hidden">
+    <div class="explode-center"></div>
+  </div>
+
+  <!-- overlay: menang -->
+  <div id="win-overlay" class="overlay hidden">
+    <div class="win-panel">
+      <div id="smiley-dance" class="smiley">😎</div>
+      <div class="win-text">🎉 Kamu Menang! 🎉</div>
+    </div>
+    <canvas id="fireworks-canvas"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
